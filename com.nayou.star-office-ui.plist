@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.nayou.star-office-ui</string>
+    
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/nayou/.openclaw/workspace/Star-Office-UI/.venv/bin/python</string>
+        <string>backend/app.py</string>
+    </array>
+    
+    <key>WorkingDirectory</key>
+    <string>/Users/nayou/.openclaw/workspace/Star-Office-UI</string>
+    
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <key>KeepAlive</key>
+    <true/>
+    
+    <key>StandardOutPath</key>
+    <string>/tmp/star-office-ui.log</string>
+    
+    <key>StandardErrorPath</key>
+    <string>/tmp/star-office-ui.err</string>
+    
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>FLASK_SECRET_KEY</key>
+        <string>star-office-dev-secret-change-me</string>
+    </dict>
+</dict>
+</plist>
